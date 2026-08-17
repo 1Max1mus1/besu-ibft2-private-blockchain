@@ -1,0 +1,12 @@
+data-path="/usr/app/data-atl-figure5"
+node-private-key-file="/usr/app/data/key"
+bootnodes=["enode://4c6e6a5b597c0089282d7f9172b48caa62234dd345c60607e74a2af088a8d548343c9418914d1da56f7fb89c85592147b800bcf1b88db5abc637e6a9c76fe684@172.29.0.10:30303"]
+rpc-http-enabled=true
+rpc-http-api=["ETH","NET","IBFT","MINER","TXPOOL"]
+rpc-http-port=8546
+p2p-port=30304
+host-allowlist=["*"]
+rpc-http-cors-origins=["all"]
+genesis-file="/network/genesis-atl.json"
+min-gas-price=0
+target-gas-limit=9500000

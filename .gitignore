@@ -1,3 +1,5 @@
 node-*/data/*
+node-*/data-atl/*
+node-*/data-atl-figure5/*
 
 !node-*/data/*.gitkeep

@@ -1,0 +1,14 @@
+data-path="/usr/app/data-atl-figure5"
+node-private-key-file="/usr/app/data/key"
+rpc-http-enabled=true
+rpc-http-api=["ETH","NET","WEB3","IBFT","TXPOOL","MINER"]
+rpc-http-cors-origins=["all"]
+host-allowlist=["*"]
+rpc-ws-enabled=true
+rpc-ws-port=8888
+metrics-port=9545
+metrics-enabled=true
+genesis-file="/network/genesis-atl.json"
+min-gas-price=0
+target-gas-limit=9500000
+tx-pool-limit-by-account-percentage=1

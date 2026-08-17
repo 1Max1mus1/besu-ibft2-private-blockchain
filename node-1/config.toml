@@ -2,7 +2,7 @@
 data-path="/usr/app/data" # Path
 
 rpc-http-enabled=true
-rpc-http-api=["ETH","NET","WEB3","IBFT"]
+rpc-http-api=["ETH","NET","WEB3","IBFT","TXPOOL"]
 
 rpc-http-cors-origins=["all"]
 

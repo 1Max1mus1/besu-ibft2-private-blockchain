@@ -1,22 +1,49 @@
 version: "3"
 services:
   node-1:
-    network_mode: host
+    networks:
+      medical:
+        ipv4_address: 172.29.0.10
+    ports:
+      - "30303:30303"
+      - "8545:8545"
+      - "8888:8888"
+      - "9545:9545"
     extends:
       file: "./node-1/docker-compose.yaml"
       service: node
   node-2:
-    network_mode: host
+    networks:
+      medical:
+        ipv4_address: 172.29.0.11
+    ports:
+      - "30304:30304"
+      - "8546:8546"
     extends:
       file: "./node-2/docker-compose.yaml"
       service: node
   node-3:
-    network_mode: host
+    networks:
+      medical:
+        ipv4_address: 172.29.0.12
+    ports:
+      - "30305:30305"
+      - "8547:8547"
     extends:
       file: "./node-3/docker-compose.yaml"
       service: node
   node-4:
-    network_mode: host
+    networks:
+      medical:
+        ipv4_address: 172.29.0.13
+    ports:
+      - "30306:30306"
+      - "8548:8548"
     extends:
       file: "./node-4/docker-compose.yaml"
       service: node
+networks:
+  medical:
+    ipam:
+      config:
+        - subnet: 172.29.0.0/24

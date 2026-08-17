@@ -1,0 +1,60 @@
+services:
+  node-1:
+    networks:
+      medical:
+        ipv4_address: 172.29.0.10
+    ports:
+      - "30303:30303"
+      - "8545:8545"
+      - "8888:8888"
+      - "9545:9545"
+    volumes:
+      - ./networkFiles/genesis-atl.json:/network/genesis-atl.json:ro
+    command: --config-file=/usr/app/config-atl.toml
+    extends:
+      file: "./node-1/docker-compose.yaml"
+      service: node
+  node-2:
+    networks:
+      medical:
+        ipv4_address: 172.29.0.11
+    ports:
+      - "30304:30304"
+      - "8546:8546"
+    volumes:
+      - ./networkFiles/genesis-atl.json:/network/genesis-atl.json:ro
+    command: --config-file=/usr/app/config-atl.toml
+    extends:
+      file: "./node-2/docker-compose.yaml"
+      service: node
+  node-3:
+    networks:
+      medical:
+        ipv4_address: 172.29.0.12
+    ports:
+      - "30305:30305"
+      - "8547:8547"
+    volumes:
+      - ./networkFiles/genesis-atl.json:/network/genesis-atl.json:ro
+    command: --config-file=/usr/app/config-atl.toml
+    extends:
+      file: "./node-3/docker-compose.yaml"
+      service: node
+  node-4:
+    networks:
+      medical:
+        ipv4_address: 172.29.0.13
+    ports:
+      - "30306:30306"
+      - "8548:8548"
+    volumes:
+      - ./networkFiles/genesis-atl.json:/network/genesis-atl.json:ro
+    command: --config-file=/usr/app/config-atl.toml
+    extends:
+      file: "./node-4/docker-compose.yaml"
+      service: node
+networks:
+  medical:
+    ipam:
+      config:
+        - subnet: 172.29.0.0/24
